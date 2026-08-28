@@ -58,6 +58,20 @@ writing-like-sun/
 └── references/
 ```
 
+Windows PowerShell：
+
+```powershell
+git clone https://github.com/LucienLL/writing-like-sun.git "$env:USERPROFILE\.codex\skills\writing-like-sun"
+```
+
+macOS / Linux：
+
+```bash
+git clone https://github.com/LucienLL/writing-like-sun.git ~/.codex/skills/writing-like-sun
+```
+
+如果你的 Codex 客户端支持上传 Skill，也可以下载仓库 ZIP，解压后上传整个 `writing-like-sun` 目录。安装后开启一个新任务，让 Codex 重新发现 Skill。
+
 它不依赖 Obsidian、本机数据库、固定路径、API Key、MCP server 或网络服务。
 
 ### 2. 直接调用
