@@ -6,9 +6,9 @@
 [![Language: Chinese](https://img.shields.io/badge/language-Chinese-c2410c)](README.md)
 [![Status: Experimental](https://img.shields.io/badge/status-experimental-7c3aed)](README.md)
 
-一颗句子的重量，通常不到一克。
+一张便签纸的重量，通常不到一克。
 
-一段真正能让人继续读下去的开头，成本无法计算。
+一个真正能让人继续读下去的开头，分量无法用秤来衡量。
 
 Writing Like Sun 把一篇高完成度的故事样文拆成标题、开头、节奏、结构、人物欲望、物件回调和结尾机制，再把这些机制交给新的虚构人物和新的事件。它不是文学课本，也不是一键制造名作的机器。它是一套可以上传、分享、复用的 Codex Skill，用来把“我喜欢这篇文章的感觉”变成可操作的写作流程。
 
