@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Like Sun"
+  short_description: "Extract story rules and draft remixes plus drama scripts"
+  default_prompt: "Use $writing-like-sun to analyze a reference story and generate a remixed article or short-drama script."
